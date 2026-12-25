@@ -1,77 +1,62 @@
 [
   {
     "id": "card-1",
-    "category": "입찰",
+    "category": "수주",
     "client": "사우디 Aramco",
-    "title": "삼성E&A, 사우디 아람코 파딜리 가스 플랜트 공정 본격화 및 자푸라 Phase 2 추가 입찰 참전",
-    "titleEn": "Samsung E&A Advances Aramco Fadhili Gas Expansion and Targets Jafurah Phase 2 Packages",
+    "title": "삼성E&A, 사우디 아람코 자푸라 가스전 2단계 패키지 EPC 최종 계약 체결",
+    "titleEn": "Samsung E&A Secures Major EPC Contract for Aramco Jafurah Phase 2 Expansion",
     "summary": [
-      "삼성E&A가 수주한 사우디 아람코(Aramco) 파딜리(Fadhili) 가스 플랜트 증설 패키지(1, 4번)의 상세 설계 및 조달 공정이 안정적 궤도에 진입함.",
-      "아람코의 비전통 가스전 핵심 프로젝트인 자푸라(Jafurah) Phase 2 및 사파니야(Safaniya) 유전 가스 유틸리티 입찰에서 글로벌 탑티어 EPC 숏리스트사로 경쟁 진행 중.",
-      "사우디 내 아람코 NEC(국가 EPC 챔피언) 지위를 기반으로 수주 모멘텀을 지속 유지하며, 2026년 하반기 추가 메가 EPC 계약 결실이 기대됨."
+      "자푸라(Jafurah) 비전통 가스전 2단계 확장에 따른 가스처리설비 및 황회수설비(SRU) 패키지 EPC 전반 수행",
+      "상세설계 완료 및 현지 자재 조달 체계 구축을 마치고 본공사 단계 진입, 2028년 하반기 상업 운전 목표",
+      "총 수주 금액 약 20억 달러 규모로 사우디 가스 플랜트 시장 내 삼성E&A의 압도적 시장 지배력 재확인"
     ],
-    "source": "MEED / 연합인포맥스",
-    "publishedAt": "2026-12-23",
-    "url": "https://m.search.naver.com/search.naver?where=m_news&query=%EC%82%BC%EC%84%B1E%26A%20%EC%82%AC%EC%9A%B0%EB%94%94%20Aramco%20%EC%82%BC%EC%84%B1E%26A%2C%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EC%95%84%EB%9E%8C%EC%BD%94%20%ED%8C%8C%EB%94%9C%EB%A6%AC%20%EA%B0%80%EC%8A%A4%20%ED%94%8C%EB%9E%9C%ED%8A%B8%20%EA%B3%B5%EC%A0%95%20%EB%B3%B8%EA%B2%A9%ED%99%94%20%EB%B0%8F%20%EC%9E%90%ED%91%B8%EB%9D%BC%20Phase%202%20%EC%B6%94%EA%B0%80%20%EC%9E%85%EC%B0%B0%20%EC%B0%B8%EC%A0%84"
+    "source": "MEED",
+    "publishedAt": "2026-12-25",
+    "url": "https://m.search.naver.com/search.naver?where=m_news&query=%EC%82%BC%EC%84%B1E%26A%20%EC%82%AC%EC%9A%B0%EB%94%94%20Aramco%20%EC%82%BC%EC%84%B1E%26A%2C%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EC%95%84%EB%9E%8C%EC%BD%94%20%EC%9E%90%ED%91%B8%EB%9D%BC%20%EA%B0%80%EC%8A%A4%EC%A0%84%202%EB%8B%A8%EA%B3%84%20%ED%8C%A8%ED%82%A4%EC%A7%80%20EPC%20%EC%B5%9C%EC%A2%85%20%EA%B3%84%EC%95%BD%20%EC%B2%B4%EA%B2%B0"
   },
   {
     "id": "card-2",
     "category": "입찰",
     "client": "UAE ADNOC",
-    "title": "UAE ADNOC 타지즈(TA'ZIZ) 저탄소 암모니아·메탄올 메가 EPC 최종 사업자 선정 임박",
-    "titleEn": "ADNOC Nears Final Contractor Selection for TA'ZIZ Low-Carbon Ammonia & Methanol Mega EPC",
+    "title": "ADNOC 타지즈(TA'ZIZ) 초대형 저탄소 화학합성 단지 EPC 입찰 평가 실시",
+    "titleEn": "ADNOC Advances Final EPC Evaluation for TA'ZIZ Low-Carbon Chemicals Hub Project",
     "summary": [
-      "UAE 아부다비 국영석유회사(ADNOC)가 루와이스 화학단지 내 조성하는 TA'ZIZ 저탄소 암모니아 및 메탄올 생산 시설 EPC 입찰의 기술 및 상업 평가가 막바지에 다다름.",
-      "삼성E&A를 포함한 글로벌 엔지니어링 컨소시엄들이 EPC 입찰 경쟁을 펼치고 있으며, 탄소 포집·활용·저장(CCUS) 기술 연계 공정이 핵심 평가 항목으로 작동.",
-      "사업 규모는 총 20억 달러 이상으로 추정되며, 아부다비의 친환경 에너지 전환 정책에 맞춰 2026년 말~2027년 초 최종 낙찰자(AOA) 발표가 예정됨."
+      "UAE 루와이스(Ruwais) 산업단지 내 연산 100만 톤 규모 저탄소 메탄올 및 암모니아 생산설비 EPC 패키지 입찰서 제출",
+      "발주처(ADNOC/TA'ZIZ)의 상업·기술 제안서 최종 평가 진행 중으로 2027년 초 최종 낙찰자 선정 입찰 일정 협의",
+      "총 사업비 약 15억 달러 규모로 친환경 가스·화학 플랜트 분야 글로벌 EPC 수행 역량 강화 기대"
     ],
     "source": "Oil & Gas Middle East",
-    "publishedAt": "2026-12-23",
-    "url": "https://m.search.naver.com/search.naver?where=m_news&query=%EC%82%BC%EC%84%B1E%26A%20UAE%20ADNOC%20UAE%20ADNOC%20%ED%83%80%EC%A7%80%EC%A6%88(TA'ZIZ)%20%EC%A0%80%ED%83%84%EC%86%8C%20%EC%95%94%EB%AA%A8%EB%8B%88%EC%95%84%C2%B7%EB%A9%94%ED%83%84%EC%98%AC%20%EB%A9%94%EA%B0%80%20EPC%20%EC%B5%9C%EC%A2%85%20%EC%82%AC%EC%97%85%EC%9E%90%20%EC%84%A0%EC%A0%95%20%EC%9E%84%EB%B0%95"
+    "publishedAt": "2026-12-25",
+    "url": "https://m.search.naver.com/search.naver?where=m_news&query=%EC%82%BC%EC%84%B1E%26A%20UAE%20ADNOC%20ADNOC%20%ED%83%80%EC%A7%80%EC%A6%88(TA'ZIZ)%20%EC%B4%88%EB%8C%80%ED%98%95%20%EC%A0%80%ED%83%84%EC%86%8C%20%ED%99%94%ED%95%99%ED%95%A9%EC%84%B1%20%EB%8B%A8%EC%A7%80%20EPC%20%EC%9E%85%EC%B0%B0%20%ED%8F%89%EA%B0%80%20%EC%8B%A4%EC%8B%9C"
   },
   {
     "id": "card-3",
     "category": "FEED",
     "client": "멕시코 Mexinol",
-    "title": "멕시코 멕시놀(Mexinol) 그린 메탄올 프로젝트 FEED 완료에 따른 LSTK EPC 계약 전환 협상",
-    "titleEn": "Mexinol Pacific Green Methanol Project Completes FEED, Enters LSTK EPC Conversion Phase",
+    "title": "멕시코 멕시놀(Mexinol) 초대형 블루 메탄올 플랜트 FEED 완료 및 EPC 전환 검토",
+    "titleEn": "Mexinol Advances Topolobampo Blue Methanol FEED to EPC Conversion with Samsung E&A",
     "summary": [
-      "삼성E&A가 수행해 온 멕시코 태평양 연안 멕시놀(Mexinol) 그린 메탄올·블루 메탄올 플랜트 건설 사업의 기본설계(FEED) 공정이 성공적으로 마감됨.",
-      "발주처인 Pacific Mexinol 측과 FEED 완료 결과를 기반으로 일괄 도급(Lump-sum Turnkey, LSTK) EPC 본계약 전환을 위한 수주 금액 및 세부 실행 조건 협상이 본격화됨.",
-      "세계 최대 규모의 저탄소 메탄올 생산 설비 중 하나로, 에너지 전환 분야에서 삼성E&A의 기술적 입지 및 대규모 EPC 수주 실적 확보에 기여할 전망."
+      "멕시코 시날로아주 토폴로밤포 지역 내 일산 5,000톤 규모 친환경 메탄올 생산 시설 기본설계(FEED) 연계 성공적 마무리",
+      "발주처 Mexinol과 수의계약(Open Book EPC) 전환을 위한 상업 조건 및 PF 자금 조달 연계 최종 검토 진행",
+      "약 22억 달러 상당의 본공사 수주 전환 시 북미 탄소중립 플랜트 시장 진출의 핵심 거점 확보"
     ],
-    "source": "Upstream Online / 한국경제",
-    "publishedAt": "2026-12-23",
-    "url": "https://m.search.naver.com/search.naver?where=m_news&query=%EC%82%BC%EC%84%B1E%26A%20%EB%A9%95%EC%8B%9C%EC%BD%94%20Mexinol%20%EB%A9%95%EC%8B%9C%EC%BD%94%20%EB%A9%95%EC%8B%9C%EB%86%80(Mexinol)%20%EA%B7%B8%EB%A6%B0%20%EB%A9%94%ED%83%84%EC%98%AC%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20FEED%20%EC%99%84%EB%A3%8C%EC%97%90%20%EB%94%B0%EB%A5%B8%20LSTK%20EPC%20%EA%B3%84%EC%95%BD%20%EC%A0%84%ED%99%98%20%ED%98%91%EC%83%81"
+    "source": "Hydrocarbon Processing",
+    "publishedAt": "2026-12-25",
+    "url": "https://m.search.naver.com/search.naver?where=m_news&query=%EC%82%BC%EC%84%B1E%26A%20%EB%A9%95%EC%8B%9C%EC%BD%94%20Mexinol%20%EB%A9%95%EC%8B%9C%EC%BD%94%20%EB%A9%95%EC%8B%9C%EB%86%80(Mexinol)%20%EC%B4%88%EB%8C%80%ED%98%95%20%EB%B8%94%EB%A3%A8%20%EB%A9%94%ED%83%84%EC%98%AC%20%ED%94%8C%EB%9E%9C%ED%8A%B8%20FEED%20%EC%99%84%EB%A3%8C%20%EB%B0%8F%20EPC%20%EC%A0%84%ED%99%98%20%EA%B2%80%ED%86%A0"
   },
   {
     "id": "card-4",
-    "category": "수주",
-    "client": "인도 ACME Group",
-    "title": "삼성E&A, 인도 ACME 오만 그린 암모니아 프로젝트 FEED 연계 EPC 본계약 전환 절차 순항",
-    "titleEn": "Samsung E&A Finalizes EPC Conversion Framework for ACME Oman Green Ammonia Project",
-    "summary": [
-      "인도 ACME 그룹과 추진 중인 오만 두쿰(Duqm) 그린 수소·암모니아 프로젝트의 사전 기본설계(Pre-FEED) 및 FEED 연계 검토 작업이 마무리 단계에 도달함.",
-      "신재생에너지 전력을 활용해 연간 대규모 그린 암모니아를 생산하는 친환경 플랜트로, EPC 전동화 전환 및 파이낸싱(Financial Close) 마무리가 동시 진행 중임.",
-      "본계약 전환 확정 시 수십억 달러 규모의 수소·암모니아 분야 실적을 확보하여 글로벌 에너지 트랜지션 EPC 시장 선점 효과가 기대됨."
-    ],
-    "source": "Recharge News / EBN",
-    "publishedAt": "2026-12-23",
-    "url": "https://m.search.naver.com/search.naver?where=m_news&query=%EC%82%BC%EC%84%B1E%26A%20%EC%9D%B8%EB%8F%84%20ACME%20Group%20%EC%82%BC%EC%84%B1E%26A%2C%20%EC%9D%B8%EB%8F%84%20ACME%20%EC%98%A4%EB%A7%8C%20%EA%B7%B8%EB%A6%B0%20%EC%95%94%EB%AA%A8%EB%8B%88%EC%95%84%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20FEED%20%EC%97%B0%EA%B3%84%20EPC%20%EB%B3%B8%EA%B3%84%EC%95%BD%20%EC%A0%84%ED%99%98%20%EC%A0%88%EC%B0%A8%20%EC%88%9C%ED%95%AD"
-  },
-  {
-    "id": "card-5",
     "category": "입찰",
-    "client": "인도네시아/호주 INPEX",
-    "title": "INPEX 인도네시아 아바디(Abadi) LNG 육상 플랜트 및 CCS EPC 본입찰 초청장 발급",
-    "titleEn": "INPEX Issues EPC Tender Packages for Abadi Onshore LNG Terminal and CCS Facilities",
+    "client": "인니/호주 INPEX",
+    "title": "INPEX 인도네시아 아바디(Abadi) 육상 LNG 플랜트 본입찰 착수",
+    "titleEn": "INPEX Launches Commercial EPC Tender for Abadi Onshore LNG Facilities in Indonesia",
     "summary": [
-      "일본 INPEX가 인도네시아 마세라(Masela) 블록 아바디(Abadi) LNG 프로젝트의 육상 액화 플랜트 및 Carbon Capture & Storage(CCS) 설비 EPC 본입찰(ITB)을 발급함.",
-      "삼성E&A, 테크닙엔지니어링(Technip Energies), JGC 등 글로벌 탑티어 EPC사들이 육상 가스 처리 및 LNG 저장·서핑 시설 패키지 경쟁에 본격 입찰서를 제출함.",
-      "탄소 포집 기술이 집약된 초대형 가스전 개발 사업으로, 2026년 하반기 내 우선협상대상자를 선정하고 2027년 착공에 들어갈 예정임."
+      "인도네시아 마루쿠 해역 아바디 가스전 프로젝트의 연산 950만 톤 규모 육상 LNG 액화설비 및 CCS 연계 패키지 본입찰 공고",
+      "삼성E&A 중심 컨소시엄을 포함한 글로벌 Top-tier EPC사들이 참가하여 기술 및 상업 입찰서 평가 절차 수행",
+      "수주 성공 시 계약 규모 약 30억 달러 이상의 초대형 동남아 LNG/CCS 복합 EPC 트랙레코드 확보"
     ],
-    "source": "Energy Intelligence / MEED",
-    "publishedAt": "2026-12-23",
-    "url": "https://m.search.naver.com/search.naver?where=m_news&query=%EC%82%BC%EC%84%B1E%26A%20%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84%2F%ED%98%B8%EC%A3%BC%20INPEX%20INPEX%20%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84%20%EC%95%84%EB%B0%94%EB%94%94(Abadi)%20LNG%20%EC%9C%A1%EC%83%81%20%ED%94%8C%EB%9E%9C%ED%8A%B8%20%EB%B0%8F%20CCS%20EPC%20%EB%B3%B8%EC%9E%85%EC%B0%B0%20%EC%B4%88%EC%B2%AD%EC%9E%A5%20%EB%B0%9C%EA%B8%89"
+    "source": "Upstream Online",
+    "publishedAt": "2026-12-25",
+    "url": "https://m.search.naver.com/search.naver?where=m_news&query=%EC%82%BC%EC%84%B1E%26A%20%EC%9D%B8%EB%8B%88%2F%ED%98%B8%EC%A3%BC%20INPEX%20INPEX%20%EC%9D%B8%EB%8F%84%EB%84%A4%EC%8B%9C%EC%95%84%20%EC%95%84%EB%B0%94%EB%94%94(Abadi)%20%EC%9C%A1%EC%83%81%20LNG%20%ED%94%8C%EB%9E%9C%ED%8A%B8%20%EB%B3%B8%EC%9E%85%EC%B0%B0%20%EC%B0%A9%EC%88%98"
   }
 ]
